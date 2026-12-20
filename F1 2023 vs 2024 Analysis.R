@@ -20,7 +20,7 @@ f1_data$Season <- as.factor(f1_data$Season)
 
 # Clean the race names for better display
 clean_name <- function(name) {
-  gsub("^.*\\s|GP$", "", name)
+  sub(" GP$", "", name)
 }
 
 f1_data$Short_Name <- sapply(as.character(f1_data$GP.Name), clean_name)
