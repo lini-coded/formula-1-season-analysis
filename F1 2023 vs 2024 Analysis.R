@@ -6,9 +6,8 @@ library(lubridate)
 library(scales)
 library(RColorBrewer)
 
-# Set the working directory and load the data
-setwd("~/Downloads/STATISTICS")
-f1_data <- read.csv("Formula1_2023_2024_calendar.csv")
+# Load the dataset from the repository's data folder
+f1_data <- read.csv("data/Formula1_2023_2024_calendar.csv")
 
 # Convert Race Date to Date format
 f1_data$Race_Date <- as.Date(f1_data$Race.Date)
